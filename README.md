@@ -10,7 +10,7 @@ Desenvolvedor Full Stack Júnior. Tenho experiência profissional com PHP, Larav
 
 **[Head tracker por webcam](https://github.com/lucas-zillmer/3d_tracking_4sims)**: rastreia a posição da cabeça em tempo real pela câmera e envia o movimento para os simuladores Assetto Corsa e BeamNG.drive. Feito em Python com OpenCV (SolvePnP), MediaPipe Face Mesh e filtro de Kalman, transmitindo os dados via UDP (protocolo FreeTrack/opentrack).
 
-**[APIs REST em .NET](https://github.com/lucas-zillmer/Teste_Tecnico_DataOn)**: um CRUD de tarefas e uma consulta de endereço por CEP integrada ao ViaCEP, documentadas com Swagger. Feito em C# e .NET.
+**[APIs REST em .NET](https://github.com/lucas-zillmer/dotnet-rest-apis)**: um CRUD de tarefas e uma consulta de endereço por CEP integrada ao ViaCEP, documentadas com Swagger. Feito em C# e .NET.
 
 ## Experiência
 
