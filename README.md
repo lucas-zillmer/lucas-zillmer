@@ -4,7 +4,7 @@ Desenvolvedor Full Stack Júnior. Tenho experiência profissional com PHP, Larav
 
 **Busco uma vaga de Desenvolvedor Full Stack Júnior**, com afinidade maior por back-end (Laravel, Node.js, APIs REST e .NET).
 
-[LinkedIn](https://www.linkedin.com/in/lucas-zillmer-80432824a) · [E-mail](mailto:lucasforteszillmer123@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/lucaszillmer/) · [E-mail](mailto:lucasforteszillmer123@gmail.com)
 
 ## Projetos
 
